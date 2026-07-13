@@ -1,0 +1,2 @@
+Privacy Policy
+This application is a private, single-user tool operated by its sole user to access **their own bank account data** via Enable Banking's PSD2 interface, for personal budgeting on a self-hosted home dashboard. Data retrieved: account transactions and balances, belonging to the operator. Data is processed and stored solely on the operator's own private server, is never shared with, sold to, or made accessible to any third party, and can be deleted by the operator at any time. No other individuals' data is accessed or processed. Contact: dowlingmatt@hotmail.co.uk
